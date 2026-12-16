@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almeqdad Matar | Associate Consultant</title>
+<meta name="description" content="Almeqdad Matar, a Bahraini Mechanical Engineering graduate moving from power systems into data and associate consulting.">
+<meta property="og:title" content="Almeqdad Matar | Associate Consultant">
+<meta property="og:description" content="From power systems to data and consulting: experience, path and community work.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213D;--clay:#A4452A;--stone:#F2EADD;--stone2:#E3D5BF;--soft:#F0B496}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--stone);color:var(--navy);font:400 1.0625rem/1.7 "IBM Plex Sans Arabic",system-ui,sans-serif}
+h1,h2,h3{font-family:Alexandria,system-ui,sans-serif;line-height:1.25}
+h1{font-size:clamp(2.6rem,8vw,5rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:1.75rem}
+h3{font-size:1.15rem}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.dark :focus-visible,.clay :focus-visible{outline-color:#fff}
+.wrap{max-width:70rem;margin:auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+header{position:sticky;top:0;z-index:5;background:var(--stone);border-bottom:2px solid var(--stone2)}
+header .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center;justify-content:space-between;padding-top:.6rem;padding-bottom:.6rem}
+nav{display:flex;flex-wrap:wrap;gap:0 1.1rem}
+nav a{text-decoration:none;padding:.35rem 0}
+nav a:hover{text-decoration:underline}
+button{font:600 1rem "IBM Plex Sans Arabic",sans-serif;background:none;color:var(--navy);border:2px solid var(--navy);padding:.3rem .9rem;cursor:pointer}
+button:hover{background:var(--navy);color:var(--stone)}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center}
+.hero.solo{grid-template-columns:1fr}
+.role{font:500 1.35rem Alexandria,sans-serif;color:var(--clay);margin:.75rem 0 1.25rem}
+.welcome{max-width:34rem;font-size:1.2rem}
+.cta{display:inline-block;margin-top:1.75rem;background:var(--clay);color:#fff;padding:.8rem 1.6rem;text-decoration:none;font-weight:600}
+.cta:hover{background:var(--navy)}
+.words{margin-top:2rem;font:700 1.4rem Alexandria,sans-serif}
+figure{background:var(--clay);padding:1rem 1rem 0;border-radius:20rem 20rem 0 0;max-width:22rem;width:100%;justify-self:end}
+figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20rem 20rem 0 0}
+.two{display:grid;grid-template-columns:1fr 2fr;gap:2rem}
+.two p{max-width:40rem;font-size:1.15rem}
+.dark{background:var(--navy);color:var(--stone)}
+.path{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.path li{position:relative;border-top:6px solid var(--clay);padding:2rem 1.25rem 0 0}
+.path li::before{content:"";position:absolute;top:-15px;left:0;width:24px;height:24px;border-radius:50%;background:var(--soft);border:6px solid var(--clay)}
+.path li:last-child{border-top-style:dashed}
+.path li:last-child::before{background:var(--navy);border-color:var(--soft)}
+.when{color:var(--soft);font-weight:600;margin:.25rem 0 .5rem}
+.job{display:grid;grid-template-columns:1fr 2fr;gap:.75rem 2rem;padding:2rem 0;border-top:2px solid var(--stone2)}
+.job ul{padding-left:1.2rem}
+.job li{margin-bottom:.35rem}
+.muted{color:var(--clay);font-weight:600}
+.band{background:var(--stone2)}
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:1fr 2fr;gap:.25rem 2rem;padding:1rem 0;border-top:2px solid rgba(20,33,61,.15)}
+.skills{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem}
+.skills li{border:2px solid var(--navy);padding:.25rem .8rem}
+.clay{background:var(--clay);color:#fff}
+.clay .rows li{border-color:rgba(255,255,255,.35)}
+.note{font-size:1.2rem;max-width:40rem;margin-bottom:2rem}
+.clay h3{margin:2.5rem 0 1rem}
+.contact{list-style:none;font-size:1.15rem;overflow-wrap:anywhere}
+.contact li{margin-bottom:.6rem}
+[lang=ar]{letter-spacing:0}
+@media(max-width:850px){
+.hero,.two,.job,.rows li{grid-template-columns:1fr}
+figure{justify-self:start;max-width:18rem}
+.path{grid-template-columns:1fr}
+.path li,.path li:last-child{border-top:0;border-left:6px solid var(--clay);padding:0 0 2rem 1.75rem}
+.path li:last-child{border-left-style:dashed}
+.path li::before{top:0;left:-15px}
+header{position:static}
+section{padding:3.25rem 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#intro{position:fixed;inset:0;z-index:50;background:var(--navy);color:var(--stone);display:grid;place-items:center;text-align:center;transition:clip-path 1s cubic-bezier(.77,0,.18,1);clip-path:circle(150% at 50% 50%)}
+#intro[hidden]{display:none}
+#intro.out{clip-path:circle(0 at 50% 50%)}
+#greet{font:700 clamp(3rem,13vw,9rem)/1.4 Alexandria,"IBM Plex Sans Arabic",sans-serif;padding:0 1rem}
+#greet.pop{animation:pop .42s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(.5em) scale(.85);filter:blur(10px)}}
+#charge{position:absolute;left:0;bottom:0;height:8px;width:100%;background:var(--soft);transform-origin:left;transform:scaleX(0)}
+#intro.run #charge{animation:fill 8s linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+#skip{position:absolute;top:1rem;right:1rem;color:var(--stone);border-color:var(--stone)}
+#meter{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--clay);transform-origin:left;transform:scaleX(0);z-index:9}
+#top{position:relative;background:var(--navy);color:var(--stone);min-height:88vh;display:grid;align-items:center;overflow:hidden}
+#grid{position:absolute;inset:0;width:100%;height:100%}
+#top .wrap{position:relative;width:100%}
+#top .role{color:var(--soft)}
+#top h1{font-size:clamp(3rem,10vw,6.5rem)}
+.go h1,.go .role,.go .welcome,.go .cta,.go .words,.go figure{animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.go .role{animation-delay:.15s}.go .welcome{animation-delay:.3s}.go .cta{animation-delay:.45s}.go .words{animation-delay:.6s}.go figure{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(50px)}}
+.lit span{opacity:1;transition:opacity .4s}
+.lit.dim span:not(.on){opacity:.18}
+.path{--p:1}
+.path li{transition:opacity .5s,transform .5s}
+.path li.off{opacity:.3;transform:translateY(18px)}
+.path li:not(.off)::before{box-shadow:0 0 0 8px rgba(240,180,150,.25),0 0 28px var(--soft)}
+.tape{overflow:hidden;background:var(--clay);color:#fff;font:700 1.5rem Alexandria,sans-serif;padding:.9rem 0;white-space:nowrap;direction:ltr}
+.tape div{display:inline-block;animation:slide 30s linear infinite}
+.tape:hover div{animation-play-state:paused}
+.tape span{padding:0 1.5rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+.projects{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.projects button{grid-column:span 2;text-align:left;border:0;min-height:13rem;padding:1.5rem;display:flex;flex-direction:column;justify-content:flex-end;background:var(--navy);color:var(--stone);transform:perspective(700px) rotateX(var(--x,0deg)) rotateY(var(--y,0deg));transition:transform .15s,background .3s}
+.projects button:nth-child(1),.projects button:nth-child(4){grid-column:span 4;background:var(--clay);color:#fff}
+.projects button:hover{background:#263b6b;color:#fff}
+.projects strong{font:700 1.5rem Alexandria,sans-serif}
+dialog{margin:auto;width:min(40rem,92vw);border:0;border-top:10px solid var(--clay);padding:2rem;background:var(--stone);color:var(--navy)}
+dialog[open]{animation:rise .45s}
+dialog::backdrop{background:rgba(20,33,61,.8)}
+dialog p{margin:1rem 0}
+dialog a{display:block;margin-bottom:.5rem}
+@media(max-width:850px){.projects button,.projects button:nth-child(n){grid-column:1/-1}#top{min-height:0}}
+@media(max-width:600px){dialog{width:100%;height:100%;max-width:100%;max-height:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.shot{display:block;width:calc(100% + 3rem);margin:-1.5rem -1.5rem auto;aspect-ratio:16/9;object-fit:cover}
+dialog .big{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-top:1rem}
+.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:min(20rem,80vw);gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}
+.gallery figure{all:unset;scroll-snap-align:start;overflow:hidden;display:block}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{padding:.5rem 0;font-weight:600}
+</style>
+</head>
+<body>
+<div id="intro" hidden><p id="greet" aria-hidden="true">مرحبا</p><button type="button" id="skip">تخطي / Skip</button><div id="charge"></div></div>
+<div id="meter" aria-hidden="true"></div>
+<header>
+<div class="wrap">
+<nav aria-label="Main">
+<a href="#about" data-ar="نبذة عني">About</a>
+<a href="#path" data-ar="مساري">My path</a>
+<a href="#work" data-ar="الخبرة">Experience</a>
+<a href="#projects" data-ar="المشاريع">Projects</a>
+<a href="#education" data-ar="التعليم">Education</a>
+<a href="#skills" data-ar="المهارات">Skills</a>
+<a href="#community" data-ar="المجتمع">Community</a>
+<a href="#contact" data-ar="تواصل">Contact</a>
+</nav>
+<button type="button" id="lang" aria-pressed="false" aria-label="Show welcome and headings in Arabic">العربية</button>
+</div>
+</header>
+
+<main>
+<section id="top" class="dark">
+<canvas id="grid" aria-hidden="true"></canvas>
+<div class="wrap hero" id="hero">
+<div>
+<h1>Almeqdad Matar</h1>
+<p class="role">Associate Consultant</p>
+<p class="welcome" data-ar="أهلاً وسهلاً، وشكراً لزيارتك. تعرّف على المحطات التي مررت بها والوجهة التي أتجه إليها، ويسعدني دائماً أن تسلّم عليّ.">Ahlan, and thank you for stopping by. Have a look at where I have been and where I am heading. You are always welcome to say hello.</p>
+<a class="cta" href="#work" data-ar="شاهد أعمالي">See my work</a>
+<p class="words" lang="ar" dir="rtl" style="text-align:left">شغف، عطاء، اصرار</p>
+</div>
+<figure><img src="images/profile.jpg" alt="Portrait of Almeqdad Matar" width="800" height="1000" onerror="this.parentNode.remove();document.getElementById('hero').classList.add('solo')"></figure>
+</div>
+</section>
+
+<section id="about" class="band">
+<div class="wrap two">
+<h2 data-ar="من هو المقداد؟">Who is Almeqdad?</h2>
+<p class="lit">I am a Mechanical Engineering graduate from Bahrain Polytechnic, currently studying in a Data Science Bootcamp with General Assembly, and pivoting into associate consulting. In my previous work planning and commissioning power systems for major operations like Formula 1 and Bapco, I learned how to break down complex operational problems, coordinate across site teams, and deliver under pressure. Now, I am bringing that structured analytical background, data skills, and hands-on project execution into advisory and project-based roles.</p>
+</div>
+</section>
+
+<div class="tape" aria-hidden="true"><div><span>شغف</span><span>✦</span><span>Power systems</span><span>✦</span><span>عطاء</span><span>✦</span><span>Data</span><span>✦</span><span>اصرار</span><span>✦</span><span>Consulting</span><span>✦</span><span>شغف</span><span>✦</span><span>Power systems</span><span>✦</span><span>عطاء</span><span>✦</span><span>Data</span><span>✦</span><span>اصرار</span><span>✦</span><span>Consulting</span><span>✦</span><span>شغف</span><span>✦</span><span>Power systems</span><span>✦</span><span>عطاء</span><span>✦</span><span>Data</span><span>✦</span><span>اصرار</span><span>✦</span><span>Consulting</span><span>✦</span><span>شغف</span><span>✦</span><span>Power systems</span><span>✦</span><span>عطاء</span><span>✦</span><span>Data</span><span>✦</span><span>اصرار</span><span>✦</span><span>Consulting</span><span>✦</span></div></div>
+
+<section id="path" class="dark">
+<div class="wrap">
+<h2 data-ar="من الإصرار إلى التحوّل">From persistence to pivot</h2>
+<ol class="path">
+<li><h3>Bahrain Polytechnic</h3><p class="when">Sep 2020 - Jan 2025</p><p>Bachelor of Engineering Technology (Mechanical).</p></li>
+<li><h3>Power systems</h3><p class="when">Jul 2025 - Present</p><p>Planning and commissioning power at Aggreko, coordinating with clients and site teams.</p></li>
+<li><h3>Data Science Bootcamp</h3><p class="when">In progress</p><p>Adding data skills with General Assembly.</p></li>
+<li><h3>Associate consulting</h3><p class="when">Where I am heading</p><p>Advisory and project-based roles.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="work">
+<div class="wrap">
+<h2 data-ar="الخبرة العملية">Work experience</h2>
+<article class="job">
+<div><h3>Power Engineer</h3><p>Aggreko, Bahrain</p><p class="muted">Jul 2025 - Present</p></div>
+<ul>
+<li>Perform commissioning, operation, maintenance, troubleshooting, and testing of diesel power generation systems across mechanical and electrical equipment in field and industrial environments.</li>
+<li>Perform generator installation, load testing, operation, shutdown, preventive/corrective maintenance, troubleshooting, and repairs.</li>
+<li>Plan and commission temporary power systems for major clients and events, including Bapco, DP World Tour, and Formula 1.</li>
+<li>Monitor generator performance and operating parameters to ensure reliable power supply and minimize downtime.</li>
+<li>Coordinate with clients and site teams to plan and manage safe and efficient power operations.</li>
+<li>Maintain technical documentation, service records, and inspections in accordance with QHSE standards.</li>
+<li>Work hands-on with diesel engines, AC alternators, electrical distribution, and generator control systems.</li>
+</ul>
+</article>
+<article class="job">
+<div><h3>Mechanical Engineering Intern</h3><p>Bapco Refining, Bahrain</p><p class="muted">Jul 2024 - Aug 2024</p></div>
+<ul>
+<li>Assigned to Plant Maintenance Department District “A” section at the LSDP Unit; engaged in lubrication techniques, field maintenance procedures, and metal treatment processes.</li>
+<li>Worked hands-on with equipment inspections, preventive maintenance strategies, and safety protocols; enhanced skills in documentation, reporting, teamwork, and problem-solving within an industrial setting.</li>
+</ul>
+</article>
+<article class="job">
+<div><h3>Mechanical Engineering Intern</h3><p>Bahrain Steel, Bahrain</p><p class="muted">Jul 2023 - Aug 2023</p></div>
+<ul>
+<li>Learned about equipment maintenance for crushers, conveyors, and ball mills.</li>
+<li>Gained experience in safety procedures, documentation, reporting, teamwork, and problem-solving in an industrial environment.</li>
+</ul>
+</article>
+<article class="job">
+<div><h3>Cashier, Accountant &amp; Marketer</h3><p>Sufrat Al Khair Restaurant, Bahrain</p><p class="muted">Jan 2021 - Dec 2022</p></div>
+<ul>
+<li>Managed cash transactions, processed orders, and maintained accurate financial records.</li>
+<li>Implemented an accounting system for tracking expenses and revenues.</li>
+<li>Handled social media marketing, promotions, and customer engagement to enhance brand visibility and sales.</li>
+</ul>
+</article>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<h2 data-ar="المشاريع">Projects</h2>
+<div class="projects"><button type="button" data-p="coffee"><img class="shot" src="images/project-coffee.jpg" alt="Specialty Coffee project photo" loading="lazy" onerror="this.remove()"><strong>Specialty Coffee</strong><span>Thinking Outside the Box (GS6205)</span></button><button type="button" data-p="power"><img class="shot" src="images/project-power.jpg" alt="Power Machines project photo" loading="lazy" onerror="this.remove()"><strong>Power Machines</strong><span>Engineering Practice (EN6990)</span></button><button type="button" data-p="casting"><img class="shot" src="images/project-casting.jpg" alt="Casting Project project photo" loading="lazy" onerror="this.remove()"><strong>Casting Project</strong><span>Manufacturing group project</span></button><button type="button" data-p="green"><img class="shot" src="images/project-green.jpg" alt="Bapco The Green School project photo" loading="lazy" onerror="this.remove()"><strong>Bapco The Green School</strong><span>High school competition</span></button></div>
+</div><dialog id="project-coffee" aria-labelledby="h-coffee"><form method="dialog"><button>Close</button></form><h3 id="h-coffee">Specialty Coffee</h3><img class="big" src="images/project-coffee.jpg" alt="Specialty Coffee project photo" loading="lazy" onerror="this.remove()"><p>Thinking Outside the Box (GS6205)</p><p>A project that challenged us to think outside the box and add value by creating a website that addresses issues for the people of Bahrain.</p><a href="https://sites.google.com/view/ssc-bh/home">See the website</a></dialog><dialog id="project-power" aria-labelledby="h-power"><form method="dialog"><button>Close</button></form><h3 id="h-power">Power Machines</h3><img class="big" src="images/project-power.jpg" alt="Power Machines project photo" loading="lazy" onerror="this.remove()"><p>Engineering Practice (EN6990)</p><p>A presentation on power machines and tools, their operation and manufacturing processes. During quarantine I also volunteered to film a video to help other students.</p><a href="https://acrobat.adobe.com/link/review?uri=urn:aaid:scds:US:ef0b563f-487f-3caa-b15a-0e4840040cc3">Open the presentation</a><a href="https://www.youtube.com/watch?v=QEqV2tO88rQ">Watch the video</a></dialog><dialog id="project-casting" aria-labelledby="h-casting"><form method="dialog"><button>Close</button></form><h3 id="h-casting">Casting Project</h3><img class="big" src="images/project-casting.jpg" alt="Casting Project project photo" loading="lazy" onerror="this.remove()"><p>Manufacturing group project</p><p>I learned how to work with SolidWorks and how to produce parts using suitable manufacturing processes, from design to finishing and quality checking.</p><a href="https://acrobat.adobe.com/link/review?uri=urn:aaid:scds:US:9916bfa1-7200-3355-b4ca-0ceff4d6e90c">Read the report</a><a href="https://www.youtube.com/watch?v=NjOu9P-RHDI">Watch the video</a></dialog><dialog id="project-green" aria-labelledby="h-green"><form method="dialog"><button>Close</button></form><h3 id="h-green">Bapco The Green School</h3><img class="big" src="images/project-green.jpg" alt="Bapco The Green School project photo" loading="lazy" onerror="this.remove()"><p>High school competition</p><p>Using vegetable starch to make durable, reusable and degradable bags as an alternative to plastic. It was my first integrated project, and I received a certificate of appreciation in 2020.</p><a href="https://acrobat.adobe.com/link/review?uri=urn:aaid:scds:US:74cf75ba-f3d0-3464-baaf-8f0a3ab23d87">Read the report</a><a href="https://acrobat.adobe.com/link/review?uri=urn:aaid:scds:US:2227c000-531d-3fb3-995d-ca4193db5a2e">Open the presentation</a></dialog>
+</section>
+
+<section id="photos" class="dark">
+<script>function drop(i){const g=i.closest('.gallery');i.parentNode.remove();if(!g.children.length)g.closest('section').remove()}</script>
+<div class="wrap">
+<h2 data-ar="صور من الميدان">Photos from the field</h2>
+<div class="gallery" tabindex="0"><figure><img src="images/aggreko.jpg" alt="On site with Aggreko" loading="lazy" onerror="drop(this)"><figcaption>On site with Aggreko</figcaption></figure><figure><img src="images/f1.jpg" alt="Formula 1 power work" loading="lazy" onerror="drop(this)"><figcaption>Formula 1 power work</figcaption></figure><figure><img src="images/garden-show.jpg" alt="Bahrain International Garden Show" loading="lazy" onerror="drop(this)"><figcaption>Bahrain International Garden Show</figcaption></figure><figure><img src="images/sochi.jpg" alt="World Youth Festival, Sochi" loading="lazy" onerror="drop(this)"><figcaption>World Youth Festival, Sochi</figcaption></figure><figure><img src="images/school-events.jpg" alt="School events team" loading="lazy" onerror="drop(this)"><figcaption>School events team</figcaption></figure></div>
+</div>
+</section>
+
+<section id="education" class="band">
+<div class="wrap">
+<h2 data-ar="التعليم والشهادات">Education and certifications</h2>
+<ul class="rows">
+<li><span class="muted">In progress</span><span>Data Science Bootcamp, General Assembly</span></li>
+<li><span class="muted">Sep 2020 - Jan 2025</span><span>Bachelor of Engineering Technology (Mechanical), Bahrain Polytechnic</span></li>
+<li><span class="muted">Oct 2023</span><span>Certified SOLIDWORKS Associate (CSWA), Dassault Systèmes</span></li>
+<li><span class="muted">Jun 2020</span><span>Professional Etiquette Certificate, EDRAAK Platform</span></li>
+</ul>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap two">
+<h2 data-ar="المهارات والأدوات">Skills and tools</h2>
+<div>
+<ul class="skills">
+<li>SOLIDWORKS (CSWA Certified)</li><li>AutoCAD</li><li>MATLAB</li><li>Microsoft Office</li><li>Data Science</li><li>Statistical Analysis</li><li>Programming &amp; Tools</li><li>Data Visualization</li><li>Project Planning &amp; Coordination</li><li>Technical Troubleshooting</li><li>Root-Cause Analysis</li><li>Stakeholder Communication</li><li>Financial Record-Keeping</li>
+</ul>
+<p style="margin-top:1.5rem">Languages: Arabic (Native), English (Fluent)</p>
+</div>
+</div>
+</section>
+
+<section id="community" class="clay">
+<div class="wrap">
+<h2 data-ar="المجتمع ومذكرات الميدان">Community and field notes</h2>
+<p class="note">I enjoy being with friends and my community, I love volunteering, and I like to give generously.</p>
+<ul class="rows">
+<li><span>Feb 2025</span><span>Organizer, Bahrain International Garden Show, National Initiative for Agricultural Development (NIAD), Bahrain</span></li>
+<li><span>Nov 2024 - Feb 2025</span><span>Farmer’s Garden Organizer, Ministry of Municipalities Affairs &amp; Agriculture</span></li>
+<li><span>Feb 2024 - Mar 2024</span><span>Participant, World Youth Festival, Sochi, Russia</span></li>
+<li><span>Apr 2023 – Sep 2024</span><span>Certified Student Activities Coordinator, Ministry of Justice, Islamic Affairs and Waqf, Sheikh Abdullah Al-Sitri Center for Teaching the Holy Quran</span></li>
+<li><span>2014 - 2020</span><span>Organizer, Participant &amp; Photographer, School Events Coordination Team, Bahrain</span></li>
+</ul>
+<h3 data-ar="الإنجازات">Achievements</h3>
+<ul class="rows">
+<li><span>Mar 2021</span><span>Participated in the Bapco Green School Award by Bapco Refining, promoting environmental sustainability</span></li>
+<li><span>Sep 2018 - Jun 2019</span><span>Held the position of Student Council President</span></li>
+</ul>
+</div>
+</section>
+
+<section id="contact" class="dark">
+<div class="wrap two">
+<h2 data-ar="تواصل معي">Get in touch</h2>
+<ul class="contact">
+<li>Email: <a href="mailto:almeqdadmatar@gmail.com">almeqdadmatar@gmail.com</a></li>
+<li><a href="http://www.linkedin.com/in/almeqdad-matar-23724b20a">LinkedIn profile</a></li>
+<li><a href="https://github.com/almeqdadmatar-wq">GitHub: almeqdadmatar-wq</a></li>
+<li><a href="https://sites.google.com/view/almeqdad-matar/about-me?authuser=0">More about me on Google Sites</a></li>
+</ul>
+</div>
+</section>
+</main>
+
+<script>
+const btn = document.getElementById('lang');
+const items = document.querySelectorAll('[data-ar]');
+items.forEach(el => el.dataset.en = el.textContent);
+let arabic = false;
+btn.addEventListener('click', () => {
+  arabic = !arabic;
+  items.forEach(el => {
+    el.textContent = arabic ? el.dataset.ar : el.dataset.en;
+    el.lang = arabic ? 'ar' : 'en';
+    el.dir = arabic ? 'rtl' : 'ltr';
+  });
+  btn.textContent = arabic ? 'English' : 'العربية';
+  btn.setAttribute('aria-pressed', arabic);
+  btn.setAttribute('aria-label', arabic ? 'Show the page in English' : 'Show welcome and headings in Arabic');
+});
+
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const top_ = document.getElementById('top');
+const intro = document.getElementById('intro');
+const greet = document.getElementById('greet');
+const words = ['مرحبا','Hello','Bonjour','Hola','Ciao','Hallo','Olá','Привет','你好','こんにちは','안녕하세요','नमस्ते','Merhaba','Jambo','Γεια σου','أهلاً وسهلاً','أنا المقداد'];
+let timers = [], done = false;
+function enter() {
+  if (done) return;
+  done = true;
+  timers.forEach(clearTimeout);
+  intro.classList.add('out');
+  setTimeout(() => intro.hidden = true, 1000);
+  document.body.style.overflow = '';
+  top_.classList.add('go');
+}
+if (!calm && !location.hash) {
+  intro.hidden = false;
+  intro.classList.add('run');
+  document.body.style.overflow = 'hidden';
+  words.forEach((w, i) => timers.push(setTimeout(() => {
+    greet.textContent = w;
+    greet.style.color = ['#F2EADD','#F0B496','#E0805C'][i % 3];
+    greet.classList.remove('pop');
+    void greet.offsetWidth;
+    greet.classList.add('pop');
+  }, i * 420)));
+  timers.push(setTimeout(enter, 8000));
+  document.getElementById('skip').addEventListener('click', enter);
+  addEventListener('keydown', e => { if (e.key === 'Escape') enter(); });
+}
+
+const lit = document.querySelector('.lit');
+lit.innerHTML = lit.textContent.split(' ').map(w => '<span>' + w + '</span>').join(' ');
+const steps = document.querySelectorAll('.path li');
+if (!calm) { lit.classList.add('dim'); steps.forEach(s => s.classList.add('off')); }
+function onScroll() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  document.getElementById('meter').style.transform = 'scaleX(' + (max ? scrollY / max : 0) + ')';
+  const r = lit.getBoundingClientRect();
+  const part = (innerHeight * .9 - r.top) / (r.height + innerHeight * .25);
+  const spans = lit.children;
+  for (let i = 0; i < spans.length; i++) spans[i].classList.toggle('on', i < part * spans.length);
+}
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+const seen = new IntersectionObserver(list => list.forEach(e => {
+  if (!e.isIntersecting) return;
+  steps.forEach((s, i) => setTimeout(() => s.classList.remove('off'), i * 500));
+  seen.disconnect();
+}), { threshold: .3 });
+seen.observe(document.querySelector('.path'));
+
+const cv = document.getElementById('grid'), c = cv.getContext('2d');
+let W, H, dots = [], mouse = { x: -999, y: -999 };
+function size() {
+  W = cv.width = top_.clientWidth;
+  H = cv.height = top_.clientHeight;
+  dots = Array.from({ length: Math.min(80, W / 14) }, () => ({ x: Math.random() * W, y: Math.random() * H, a: Math.random() - .5, b: Math.random() - .5 }));
+}
+function draw() {
+  c.clearRect(0, 0, W, H);
+  dots.forEach((d, i) => {
+    if (!calm) { d.x += d.a * .6; d.y += d.b * .6; }
+    if (d.x < 0 || d.x > W) d.a *= -1;
+    if (d.y < 0 || d.y > H) d.b *= -1;
+    c.fillStyle = '#F0B496';
+    c.fillRect(d.x - 2, d.y - 2, 4, 4);
+    dots.slice(i + 1).concat(mouse).forEach(o => {
+      const reach = o === mouse ? 200 : 120, far = Math.hypot(d.x - o.x, d.y - o.y);
+      if (far > reach) return;
+      c.strokeStyle = 'rgba(224,128,92,' + (1 - far / reach) * .6 + ')';
+      c.beginPath(); c.moveTo(d.x, d.y); c.lineTo(o.x, o.y); c.stroke();
+    });
+  });
+  if (!calm) requestAnimationFrame(draw);
+}
+addEventListener('resize', () => { size(); if (calm) draw(); });
+size(); draw();
+top_.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+top_.addEventListener('pointerleave', () => { mouse.x = mouse.y = -999; });
+
+document.querySelectorAll('[data-p]').forEach(b => {
+  b.addEventListener('click', () => { location.hash = 'project-' + b.dataset.p; });
+  if (calm) return;
+  b.addEventListener('pointermove', e => {
+    const r = b.getBoundingClientRect();
+    b.style.setProperty('--x', (.5 - (e.clientY - r.top) / r.height) * 10 + 'deg');
+    b.style.setProperty('--y', ((e.clientX - r.left) / r.width - .5) * 10 + 'deg');
+  });
+  b.addEventListener('pointerleave', () => { b.style.setProperty('--x', '0deg'); b.style.setProperty('--y', '0deg'); });
+});
+function openFromHash() {
+  const d = location.hash.startsWith('#project-') && document.querySelector('dialog' + location.hash);
+  document.querySelectorAll('dialog[open]').forEach(o => { if (o !== d) o.close(); });
+  if (d && !d.open) d.showModal();
+}
+document.querySelectorAll('dialog').forEach(d => d.addEventListener('close', () => {
+  if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search);
+}));
+addEventListener('hashchange', openFromHash);
+openFromHash();
+</script>
+</body>
+</html>
