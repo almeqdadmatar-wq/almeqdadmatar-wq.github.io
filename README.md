@@ -1,4 +1,4 @@
 # almeqdadmatar-wq.github.io
 
 find my portfolio here
-🌐 Portfolio: [almeqdad-matar](C:/Users/Admin/Desktop/GitHub/almeqdadmatar-wq.github.io/Portfolio%20index.html)
+🌐 Portfolio: [almeqdad-matar](https://github.com/almeqdadmatar-wq/almeqdadmatar-wq.github.io/blob/main/Portfolio%20index.html)
