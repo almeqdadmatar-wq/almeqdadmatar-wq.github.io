@@ -114,13 +114,6 @@ window.SITE = {
         ["family event 6.JPG", "Family event, photo 6"],
         ["family event 7.JPG", "Family event, photo 7"],
       ] },
-    { id: "more", year: "More", title: "More moments",
-      text: "A few more pictures from along the way.",
-      photos: [
-        ["IMG_6041.PNG", "Photo from my camera roll, 1"],
-        ["IMG_6042.PNG", "Photo from my camera roll, 2"],
-        ["IMG_6045.PNG", "Photo from my camera roll, 3"],
-      ] },
     { id: "now", year: "Now", title: "Data Science Bootcamp",
       text: "Studying with General Assembly and adding data skills to an engineering background.",
       photos: [
