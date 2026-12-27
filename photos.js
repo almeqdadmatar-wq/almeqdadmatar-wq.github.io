@@ -96,6 +96,10 @@ window.SITE = {
       text: "Commissioning and operating temporary power for Bapco, DP World Tour and Formula 1, with client and site teams.",
       photos: [
         ["aggreko-generators-bahrain-bay.jpg", "Aggreko generators and a distribution board beside the Bahrain waterfront"],
+        ["aggreko-yard-team.jpg", "Six colleagues in Aggreko coveralls and vests beside a crane yard"],
+        ["aggreko-generator-team.jpg", "Seven colleagues in front of an open generator"],
+        ["aggreko-break.jpg", "Four colleagues sitting together in the shade"],
+        ["aggreko-heat-selfie.jpg", "Selfie with the site team in the heat beside a generator container"],
         ["Aggreko 1.jpg", "Aggreko site photo 1"],
         ["Aggreko 2.PNG", "Aggreko site photo 2"],
       ] },
