@@ -103,17 +103,6 @@ window.SITE = {
         ["Aggreko 1.jpg", "Aggreko site photo 1"],
         ["Aggreko 2.PNG", "Aggreko site photo 2"],
       ] },
-    { id: "family", year: "Family", title: "Family events",
-      text: "Time with family and loved ones.",
-      photos: [
-        ["family event 1.JPG", "Family event, photo 1"],
-        ["family event 2.JPG", "Family event, photo 2"],
-        ["family event 3.JPG", "Family event, photo 3"],
-        ["family event 4.JPG", "Family event, photo 4"],
-        ["family event 5.JPG", "Family event, photo 5"],
-        ["family event 6.JPG", "Family event, photo 6"],
-        ["family event 7.JPG", "Family event, photo 7"],
-      ] },
     { id: "now", year: "Now", title: "Data Science Bootcamp",
       text: "Studying with General Assembly and adding data skills to an engineering background.",
       photos: [
